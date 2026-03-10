@@ -1,0 +1,14 @@
+pandas
+numpy
+openai
+gensim
+scipy
+llama-index
+llama-index-embeddings-openai
+llama-index-llms-openai
+llama-index-llms-anthropic
+python-dotenv
+nltk
+matplotlib
+ipython
+jupyter
